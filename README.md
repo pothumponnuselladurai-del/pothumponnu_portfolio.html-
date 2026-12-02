@@ -29,4 +29,3 @@ I am a Computer Science and Engineering student at Sri Venkateswara College of E
 ## Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/pothumponnu-s-cse-035a55379/)
 - [GitHub](https://github.com/pothumponnuselladurai-del)
-- [HackerRank](https://www.hackerrank.com/profile/2024cs0171)
